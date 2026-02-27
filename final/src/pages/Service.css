@@ -1,0 +1,65 @@
+/* Service.css */
+
+/* Container for the whole section */
+.service-container {
+  text-align: center; /* centers heading and paragraph */
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* Page heading */
+.service-container .title-center {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Paragraph under heading */
+.service-container p {
+  font-size: 18px;
+  margin-bottom: 40px;
+  color: #555;
+}
+
+/* Container for all cards */
+.service-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* centers cards horizontally */
+  gap: 20px; /* space between cards */
+}
+
+/* Individual card styling */
+.service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;      /* center content inside card */
+  justify-content: center;  /* vertically center content */
+  text-align: center;       /* center text */
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 30px 20px;
+  width: 250px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Card heading */
+.service-card h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #007BFF; /* Webcraft Studio accent color */
+}
+
+/* Card paragraph */
+.service-card p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Hover effect for cards */
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}

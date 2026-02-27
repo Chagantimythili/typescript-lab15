@@ -1,0 +1,30 @@
+.home-container {
+  width: 100%;
+  min-height: 80vh;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;       
+  justify-content: center;   
+  text-align: center;
+  padding-top: 40px;
+}
+
+.title-center {
+  text-align: center;      /* centers the text */
+  width: 100%;             /* full width so it's centered */
+  display: block;
+}
+
+
+.home-image {
+  width: 500px;
+  max-width: 90%;
+  border-radius: 12px;
+ 
+  margin: 0 auto;             /* Ensures center */
+  display: block;
+ 
+}
+

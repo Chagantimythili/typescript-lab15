@@ -1,0 +1,32 @@
+/* Center everything inside the contact section */
+.contact {
+  text-align: center;   /* centers all text */
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Make form fields stack and center */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;  /* centers the inputs and button */
+  gap: 15px;            /* space between inputs */
+  max-width: 400px;
+  margin: 0 auto;       /* centers form on the page */
+}
+
+/* Input and textarea width */
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  text-align: center;   /* optional: center text inside fields */
+}
+
+/* Button styling */
+.contact button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
